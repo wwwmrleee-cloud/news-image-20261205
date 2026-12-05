@@ -1,5 +1,9 @@
 # 5 December 2026 in one image — 50 stories, 10 regions
 
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/wwwmrleee-cloud/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/wwwmrleee-cloud/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+
 [![make.fun](https://img.shields.io/badge/make.fun-news--image--20261205-blue.svg)](https://make.fun/bounty/news-image-20261205)
 [![prize](https://img.shields.io/badge/prize-%24100-green.svg)](https://make.fun/bounty/news-image-20261205)
 [![stories](https://img.shields.io/badge/stories-50-orange.svg)](https://make.fun/bounty/news-image-20261205)
