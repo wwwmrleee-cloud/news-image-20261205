@@ -40,7 +40,7 @@ against Reuters / AP / BBC.
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
-# writes out/entry.png (1024x1024 PNG, 168,376 bytes)
+# writes out/entry.png (1024x1024 PNG, 168,386 bytes)
 ```
 
 `main.py` is Python 3.13, standard library only. It copies `entry.png`
